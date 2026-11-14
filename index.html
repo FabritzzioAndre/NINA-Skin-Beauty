@@ -441,6 +441,117 @@ html[data-theme="dark"] .drawer .close{background:#34404c!important;color:#fff!i
 .nina-freight-total{display:flex;justify-content:space-between;align-items:center;margin-top:14px;padding:13px;border-radius:10px;background:#f3e8d5;color:#5a462a}
 .nina-freight-total strong{font-size:19px}
 @media(max-width:540px){.nina-freight-inputs{grid-template-columns:1fr}}
+
+/* v2026-11-14: dark theme contrast for catalog filters and commercial workspace */
+html[data-theme="dark"] .catalog .filters .chip:not(.active){
+ background:#26303b!important;color:#f5eee3!important;border-color:#596573!important;
+}
+html[data-theme="dark"] .catalog .filters .chip.active{
+ background:#788a6c!important;color:#101a15!important;border-color:#a4b795!important;
+}
+html[data-theme="dark"] .catalog .filters .chip:hover{border-color:#d8b56a!important}
+html[data-theme="dark"] .catalog .filters .chip:focus-visible{outline:2px solid #e6c57d;outline-offset:2px}
+html[data-theme="dark"] .overlay.nina-full-admin,
+html[data-theme="dark"] .overlay.nina-full-admin .drawer,
+html[data-theme="dark"] .overlay.nina-full-admin .nina-dashboard-grid,
+html[data-theme="dark"] .overlay.nina-full-admin .nina-dashboard-main{
+ background:#121820!important;color:#eee9e1!important;
+}
+html[data-theme="dark"] .overlay.nina-full-admin .nina-dashboard-sidebar{
+ background:#0d1219!important;color:#f3e9dc!important;border-right:1px solid #39424c;
+}
+html[data-theme="dark"] .overlay.nina-full-admin .nina-dashboard-title h2,
+html[data-theme="dark"] .overlay.nina-full-admin #ninaAdminRoot h2,
+html[data-theme="dark"] .overlay.nina-full-admin #ninaAdminRoot h3,
+html[data-theme="dark"] .overlay.nina-full-admin #ninaAdminRoot h4{
+ color:#f5eee3!important;
+}
+html[data-theme="dark"] .overlay.nina-full-admin #ninaAdminRoot .nina-admin-card,
+html[data-theme="dark"] .overlay.nina-full-admin #ninaAdminRoot .nina-freight-row,
+html[data-theme="dark"] .overlay.nina-full-admin #ninaAdminRoot .nina-photo-item{
+ background:#202a35!important;border-color:#465360!important;color:#f4eee4!important;box-shadow:none!important;
+}
+html[data-theme="dark"] .overlay.nina-full-admin #ninaAdminRoot .nina-photo-zone,
+html[data-theme="dark"] .overlay.nina-full-admin #ninaAdminRoot .nina-freight-area{
+ background:#1b2530!important;border-color:#a18451!important;color:#f5eee4!important;
+}
+html[data-theme="dark"] .overlay.nina-full-admin #ninaAdminRoot .nina-freight-total{
+ background:#303b47!important;color:#f3e4c6!important;
+}
+html[data-theme="dark"] .overlay.nina-full-admin #ninaAdminRoot .nina-admin-card label,
+html[data-theme="dark"] .overlay.nina-full-admin #ninaAdminRoot .nina-freight-row label,
+html[data-theme="dark"] .overlay.nina-full-admin #ninaAdminRoot strong,
+html[data-theme="dark"] .overlay.nina-full-admin #ninaAdminRoot b{
+ color:#f5eee3!important;
+}
+html[data-theme="dark"] .overlay.nina-full-admin #ninaAdminRoot .nina-admin-hint,
+html[data-theme="dark"] .overlay.nina-full-admin #ninaAdminRoot .nina-dashboard-muted,
+html[data-theme="dark"] .overlay.nina-full-admin #ninaAdminRoot p,
+html[data-theme="dark"] .overlay.nina-full-admin #ninaAdminRoot small,
+html[data-theme="dark"] .overlay.nina-full-admin .nina-dashboard-title p{
+ color:#c8c2b8!important;
+}
+html[data-theme="dark"] .overlay.nina-full-admin #ninaAdminRoot input:not([type="checkbox"]),
+html[data-theme="dark"] .overlay.nina-full-admin #ninaAdminRoot textarea,
+html[data-theme="dark"] .overlay.nina-full-admin #ninaAdminRoot select{
+ background:#17212c!important;color:#f7f1e7!important;border:1px solid #627083!important;
+}
+html[data-theme="dark"] .overlay.nina-full-admin #ninaAdminRoot input::placeholder,
+html[data-theme="dark"] .overlay.nina-full-admin #ninaAdminRoot textarea::placeholder{
+ color:#adb6be!important;opacity:1;
+}
+html[data-theme="dark"] .overlay.nina-full-admin #ninaAdminRoot input:focus,
+html[data-theme="dark"] .overlay.nina-full-admin #ninaAdminRoot textarea:focus,
+html[data-theme="dark"] .overlay.nina-full-admin #ninaAdminRoot select:focus{
+ outline:2px solid #d8b56a!important;outline-offset:1px;
+}
+html[data-theme="dark"] .overlay.nina-full-admin #ninaAdminRoot .nina-demo-catalog-item,
+html[data-theme="dark"] .overlay.nina-full-admin #ninaAdminRoot .nina-catalog-preview{
+ background:#1a2430!important;border-color:#4b5868!important;
+}
+html[data-theme="dark"] .overlay.nina-full-admin #ninaAdminRoot .nina-demo-catalog-name,
+html[data-theme="dark"] .overlay.nina-full-admin #ninaAdminRoot .nina-demo-catalog-price,
+html[data-theme="dark"] .overlay.nina-full-admin #ninaAdminRoot .nina-demo-catalog-desc,
+html[data-theme="dark"] .overlay.nina-full-admin #ninaAdminRoot .nina-demo-catalog-brand{
+ color:#f1e5d1!important;
+}
+html[data-theme="dark"] .overlay.nina-full-admin #ninaAdminRoot .nina-demo-catalog-brand{color:#e1bd7a!important}
+html[data-theme="dark"] .overlay.nina-full-admin #ninaAdminRoot .nina-admin-table th,
+html[data-theme="dark"] .overlay.nina-full-admin #ninaAdminRoot .nina-admin-table td{
+ color:#f0e9dd!important;border-color:#4b5662!important;
+}
+html[data-theme="dark"] .overlay.nina-full-admin #ninaAdminRoot .nina-admin-table button,
+html[data-theme="dark"] .overlay.nina-full-admin #ninaAdminRoot .nina-photo-actions button,
+html[data-theme="dark"] .overlay.nina-full-admin #ninaAdminRoot .nina-freight-row-head button{
+ color:#f6e9ce!important;background:#303c49!important;border-color:#617080!important;
+}
+html[data-theme="dark"] .overlay.nina-full-admin #ninaAdminRoot .nina-stat{
+ background:#293440!important;color:#f1eadd!important;
+}
+html[data-theme="dark"] .overlay.nina-full-admin #ninaAdminRoot .nina-stat small{color:#d4c9b8!important}
+html[data-theme="dark"] .overlay.nina-full-admin #ninaAdminRoot .nina-stat strong{color:#f7e9d1!important}
+html[data-theme="dark"] .overlay.nina-full-admin #ninaAdminRoot .nina-status{
+ color:#d2f1d8!important;background:#2a493c!important;
+}
+html[data-theme="dark"] .overlay.nina-full-admin #ninaAdminRoot .nina-status.off{
+ color:#f8dfa9!important;background:#55422b!important;
+}
+html[data-theme="dark"] .overlay.nina-full-admin #ninaAdminRoot .nina-warning{
+ color:#f1d59c!important;background:#4b3925!important;
+}
+html[data-theme="dark"] .overlay.nina-full-admin #ninaAdminRoot .nina-dashboard-menu button{
+ color:#e1e6ea!important;
+}
+html[data-theme="dark"] .overlay.nina-full-admin #ninaAdminRoot .nina-dashboard-menu button.active{
+ color:#f4d597!important;background:#343b42!important;
+}
+html[data-theme="dark"] .overlay.nina-full-admin .nina-private-pill{
+ background:#35302a!important;border-color:#8d7047!important;color:#f4d49b!important;
+}
+html[data-theme="dark"] .overlay.nina-full-admin #ninaAdminRoot .nina-photo-item img{
+ background:#273441!important;
+}
+
 </style>
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
   
